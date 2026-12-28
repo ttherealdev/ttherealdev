@@ -1,149 +1,145 @@
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/banner-light.svg">
-  <img alt="Anas Mohamed" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/banner-dark.svg" width="100%">
-</picture>
-
-<a href="https://anas-mohamed.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=FF7B35&center=true&vCenter=true&width=560&height=45&lines=building+for+the+web%2C+shipping+on+Linux;TypeScript+by+day%2C+Rust+by+night;Next.js+%C2%B7+Node+%C2%B7+Postgres+%C2%B7+Prisma;always+one+more+refactor+away+from+done" alt="what I do" />
+<a href="https://anas.codes">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/hero-still.png">
+    <img src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/hero.webp" width="100%" alt="The word anas pours itself out of liquid metal. Zib, a small metal character, climbs out, walks across the letters, winks and melts back in.">
+  </picture>
 </a>
 
+Ahlan. I'm Zib. I used to be his logo, then I climbed out.
+
+He's busy, so you get me. **Click a question.**
+
+<details>
+<summary><b>Who is he?</b></summary>
+<br>
+<img align="right" width="130" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/laptop.webp" alt="Zib turning into a laptop">
+
+Anas Mohamed, a software engineer from Fayoum, Egypt. He designs the thing, then builds all of it, from the database to the last hover state.
+
+Mostly TypeScript, Next.js and Postgres. Rust when he wants to feel something.
+
+<details>
+<summary>Is he any good?</summary>
 <br>
 
-<a href="https://anas-mohamed.vercel.app"><img src="https://img.shields.io/badge/Portfolio-anas--mohamed.vercel.app-FF7B35?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117" alt="Portfolio"></a> <a href="https://discord.com/users/555873880384995329"><img src="https://img.shields.io/badge/Discord-let's_talk-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0d1117" alt="Discord"></a> <a href="https://github.com/ttherealdev?tab=followers"><img src="https://img.shields.io/github/followers/ttherealdev?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=0d1117&color=58A6FF" alt="Followers"></a> <img src="https://komarev.com/ghpvc/?username=ttherealdev&style=for-the-badge&label=Visitors&color=39D353&labelColor=0d1117" alt="Profile views">
+I'm a metal logo with legs and opinions. He drew me, then taught me to walk. You decide.
 
-</div>
+<details>
+<summary>Fair. What's he like to work with?</summary>
+<br>
 
----
+He'll tell you when an idea is bad, then stay up fixing it anyway. He also can't leave an animation alone. This page was supposed to be three lines.
 
-## `~/whoami`
+</details>
+</details>
 
-```rust
-pub struct Anas;
+<details>
+<summary>What's on his desk?</summary>
+<br>
 
-impl Developer for Anas {
-    const LOCATION: &'static str = "Fayoum, Egypt 🇪🇬";
-    const ROLE:     &'static str = "Full-stack engineer, freelance";
-    const DAILY:    &'static str = "Arch Linux + Neovim + too much coffee";
+NixOS, a Hyprland desktop he wrote himself because every status bar annoyed him, and a cup that is always almost empty.
 
-    fn currently(&self) -> Focus {
-        Focus {
-            building:  "playercn — watch anything together, one link, zero signup",
-            learning:  "Rust, systems-level thinking, and cloud architecture",
-            open_to:   "freelance work and collaboration on ambitious ideas",
-        }
-    }
+<img width="110" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/cup.webp" alt="Zib turning into a coffee cup">
 
-    fn philosophy() -> &'static str {
-        "Coding is the art of turning coffee into code. ☕"
-    }
-}
-```
+</details>
+<br clear="right">
+</details>
 
----
+<details>
+<summary><b>What has he made?</b></summary>
+<br>
 
-## `~/stack`
+<a href="https://github.com/ttherealdev/computerge"><img align="left" width="120" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/computerge.webp" alt="The Computerge logo in blue metal"></a>
 
-<table>
-  <tr>
-    <td width="150"><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=typescript,javascript,rust,html,css,bash&theme=dark" alt="TypeScript, JavaScript, Rust, HTML, CSS, Bash"></td>
-  </tr>
-  <tr>
-    <td><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwindcss,vite,figma&theme=dark" alt="React, Next.js, Tailwind, Vite, Figma"></td>
-  </tr>
-  <tr>
-    <td><b>Backend&nbsp;&amp;&nbsp;Data</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,expressjs,prisma,postgresql,mongodb,supabase&theme=dark" alt="Node.js, Express, Prisma, PostgreSQL, MongoDB, Supabase"></td>
-  </tr>
-  <tr>
-    <td><b>Tooling&nbsp;&amp;&nbsp;OS</b></td>
-    <td><img src="https://skillicons.dev/icons?i=arch,linux,neovim,git,githubactions,docker,vercel,bun&theme=dark" alt="Arch, Linux, Neovim, Git, GitHub Actions, Docker, Vercel, Bun"></td>
-  </tr>
-</table>
+**[Computerge](https://github.com/ttherealdev/computerge)**<br>
+A hardware store that lives in two countries. Egypt pays in pounds and reads right to left, the US pays in dollars and doesn't. [Go in](https://computerge.vercel.app).
 
----
+<br clear="left">
 
-## `~/projects`
+<a href="https://github.com/mak3r-net"><img align="left" width="120" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/mak3r.webp" alt="The Mak3r logo in red metal"></a>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**[Mak3r](https://github.com/mak3r-net)**<br>
+Discord bots, hosted for people who don't want to know what a server is. Still being built. So am I, honestly.
 
-### 🎬 [playercn](https://github.com/ttherealdev/playercn)
-Create a room, share one link, and everyone lands on the **same frame** — voice chat, a shared queue and live chat. No account needed to join.
+<br clear="left">
 
-`TypeScript` `WebRTC` `Realtime`
+<a href="https://github.com/ttherealdev/najm-shell"><img align="left" width="120" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/najm.webp" alt="A metal star"></a>
 
-</td>
-<td width="50%" valign="top">
+**[najm](https://github.com/ttherealdev/najm-shell)**<br>
+The desktop from his desk. Panels melt out of the bar and the colours come from your wallpaper. The name is Arabic for star.
 
-### 🛒 [computerge](https://github.com/ttherealdev/computerge)
-A full e-commerce store with a working payment gateway, from catalogue to checkout.
+<br clear="left">
 
-[**Live demo →**](https://computerge.vercel.app)
+<a href="https://github.com/ttherealdev/playercn"><img align="left" width="120" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/playercn.webp" alt="A metal play button"></a>
 
-`TypeScript` `Next.js` `Payments`
+**[playercn](https://github.com/ttherealdev/playercn)**<br>
+Send one link and everyone watches the same frame at the same moment. Nobody has to count to three.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<br clear="left">
 
-### 🏫 [gamal-abdelnasser](https://github.com/ttherealdev/gamal-abdelnasser)
-School management system built for an Egyptian school — students, staff and grades in one place.
+There's more in the [drawer](https://github.com/ttherealdev?tab=repositories).
 
-[**Live demo →**](https://gamal-abdelnasser.vercel.app)
+</details>
 
-`TypeScript` `Next.js` `Postgres`
+<details>
+<summary><b>What does he do all day?</b></summary>
+<br>
 
-</td>
-</tr>
-</table>
+This is his last year on GitHub. Busy weeks are hills. I have to walk it every day.
 
-<div align="center">
-<a href="https://github.com/ttherealdev?tab=repositories"><b>→ every other repo</b></a>
-</div>
+<img width="100%" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/output/year.svg" alt="The last year of contributions as hills of liquid metal, with Zib walking over them">
 
----
+<details>
+<summary>And the flat parts?</summary>
+<br>
 
-## `~/stats`
+He was asleep. Same as me.
 
-<div align="center">
+<img width="110" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/sleep.webp" alt="Zib melted and asleep">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ttherealdev&theme=github_dark" width="100%" alt="Profile summary">
+</details>
+</details>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ttherealdev&theme=github_dark" width="49%" alt="Languages by repository"> <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ttherealdev&theme=github_dark" width="49%" alt="Languages by commit">
+<details>
+<summary><b>I need him to build something.</b></summary>
+<br>
+<img align="right" width="130" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/mail.webp" alt="Zib turning into an envelope">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ttherealdev&bg_color=0d1117&color=e6edf3&line=FF7B35&point=58A6FF&area=true&area_color=FF7B35&hide_border=true&radius=8" width="100%" alt="Contribution activity graph">
+Good, I want a bigger page.
 
-</div>
+[Write to him](mailto:anasmo.dev@gmail.com), or find him on [Discord](https://discord.com/users/555873880384995329) and [Instagram](https://www.instagram.com/ttherealdev). Say what it is and who it's for. A messy first message is fine.
 
----
+<br clear="right">
+</details>
 
-## `~/snake`
+<details>
+<summary><i>Poke Zib.</i></summary>
+<br>
+<img width="120" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/poke.webp" alt="Zib wobbling and smiling">
 
-<div align="center">
+That tickles.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/output/snake-light.svg">
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/output/snake-dark.svg" width="100%">
-</picture>
+<details>
+<summary><i>Again.</i></summary>
+<br>
 
-</div>
+Hey.
 
----
+<details>
+<summary><i>Again.</i></summary>
+<br>
+<img width="120" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/code.webp" alt="Zib turning into code brackets">
 
-<div align="center">
+I can close your tab, you know. I can't. But I thought about it.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/footer-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/footer-light.svg">
-  <img alt="" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/footer-dark.svg" width="100%">
-</picture>
+<details>
+<summary><i>One more.</i></summary>
+<br>
+<img width="120" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/heart.webp" alt="Zib turning into a heart">
 
-</div>
+Okay, I like you. On his [website](https://anas.codes) you can pick me up and throw me. Don't tell him I said that.
+
+</details>
+</details>
+</details>
+</details>
