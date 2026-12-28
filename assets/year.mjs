@@ -64,21 +64,23 @@ const path = Array.from({ length: steps + 1 }, (_, i) => {
   return `${((i / steps) * 100).toFixed(2)}%{transform:translate(${x.toFixed(1)}px,${(FLOOR - foot).toFixed(1)}px)}`;
 }).join("");
 const sheet = readFileSync(new URL("walk.webp", import.meta.url)).toString("base64");
+const font = readFileSync(new URL("label.woff2", import.meta.url)).toString("base64");
 const total = calendar.totalContributions;
 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${total} contributions in the last year, drawn as hills of liquid metal">
 <style>
+@font-face{font-family:B;src:url(data:font/woff2;base64,${font})}
 .go{animation:go 54s linear infinite alternate}
 .face{animation:face 108s steps(1) infinite}
 .legs{animation:legs .85s steps(12) infinite}
-text{font:500 14px ui-sans-serif,system-ui,sans-serif;fill:#848d97}
+text{font:500 24px B,ui-sans-serif,system-ui,sans-serif;fill:#848d97}
 @keyframes go{${path}}
 @keyframes face{0%{transform:scaleX(1)}50%{transform:scaleX(-1)}}
 @keyframes legs{to{transform:translateX(-1536px)}}
 @media (prefers-reduced-motion:reduce){.go,.face,.legs{animation-play-state:paused}}
 </style>
 <defs><linearGradient id="m" x2="0" y2="1"><stop offset=".84" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="f"><rect width="${W}" height="${H}" fill="url(#m)"/></mask></defs>
-<text x="0" y="16">A year ago</text><text x="${W}" y="16" text-anchor="end">Today, ${total} contributions later</text>
+<text x="0" y="24">A year ago</text><text x="${W}" y="24" text-anchor="end">Today, ${total} contributions later</text>
 <g mask="url(#f)">${metal.join("")}</g>
 <g class="go"><g class="face"><svg x="-34" y="-59" width="68" height="68" viewBox="0 0 128 128"><image class="legs" width="1536" height="128" href="data:image/webp;base64,${sheet}"/></svg></g></g>
 </svg>`;

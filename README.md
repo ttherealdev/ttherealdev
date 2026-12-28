@@ -1,145 +1,53 @@
-<a href="https://anas.codes">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/hero-still.png">
-    <img src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/hero.webp" width="100%" alt="The word anas pours itself out of liquid metal. Zib, a small metal character, climbs out, walks across the letters, winks and melts back in.">
-  </picture>
-</a>
+<a href="https://anas.codes"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/hero-still.png"><img width="100%" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/hero.webp" alt="The word anas pours itself out of liquid metal. Zib, a small metal character, climbs out, walks across the letters, winks and melts back in."></picture></a>
 
-Ahlan. I'm Zib. I used to be his logo, then I climbed out.
+<a href="https://anas.codes/"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/intro-light.svg"><img width="100%" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/intro-dark.svg" alt="Ahlan. I'm Zib. I used to be his logo. Then I climbed out. He's Anas Mohamed, a software engineer from Fayoum, Egypt. He's busy, so I'm showing you around."></picture></a>
 
-He's busy, so you get me. **Click a question.**
-
-<details>
-<summary><b>Who is he?</b></summary>
-<br>
-<img align="right" width="130" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/laptop.webp" alt="Zib turning into a laptop">
-
-Anas Mohamed, a software engineer from Fayoum, Egypt. He designs the thing, then builds all of it, from the database to the last hover state.
-
-Mostly TypeScript, Next.js and Postgres. Rust when he wants to feel something.
-
-<details>
-<summary>Is he any good?</summary>
 <br>
 
-I'm a metal logo with legs and opinions. He drew me, then taught me to walk. You decide.
+<a href="https://anas.codes/work"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/work-light.svg"><img width="100%" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/work-dark.svg" alt="Things he made. I posed for all of them."></picture></a>
 
-<details>
-<summary>Fair. What's he like to work with?</summary>
+<a href="https://github.com/ttherealdev/computerge"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/computerge-still.webp"><img width="29%" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/computerge.webp" alt=""></picture><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/p-computerge-light.svg"><img width="68%" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/p-computerge-dark.svg" alt="Computerge, a hardware store for Egypt and the US, in Arabic and English. Next.js, tRPC, Prisma, Typesense, Stripe, Paymob."></picture></a>
+
+<a href="https://github.com/mak3r-net"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/p-mak3r-light.svg"><img width="68%" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/p-mak3r-dark.svg" alt="Mak3r, hosting for Discord bots. Still being built. Turborepo, Next.js, tRPC, Postgres, Docker."></picture><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/mak3r-still.webp"><img width="29%" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/mak3r.webp" alt=""></picture></a>
+
+<a href="https://github.com/ttherealdev/najm-shell"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/najm-still.webp"><img width="29%" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/najm.webp" alt=""></picture><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/p-najm-light.svg"><img width="68%" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/p-najm-dark.svg" alt="najm, a Linux desktop shell written from scratch. Quickshell, QML, Rust, Hyprland."></picture></a>
+
+<a href="https://github.com/ttherealdev/playercn"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/p-playercn-light.svg"><img width="68%" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/p-playercn-dark.svg" alt="playercn, watch anything together in sync from one link. Rust, Axum, Next.js, Postgres, Redis."></picture><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/playercn-still.webp"><img width="29%" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/playercn.webp" alt=""></picture></a>
+
+<a href="https://github.com/ttherealdev/gadwly"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/gadwly-still.webp"><img width="29%" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/gadwly.webp" alt=""></picture><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/p-gadwly-light.svg"><img width="68%" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/p-gadwly-dark.svg" alt="Gadwly, an Arabic-first planner for students, with prayer times. Next.js, tRPC, Prisma, Expo."></picture></a>
+
+<a href="https://github.com/ttherealdev/gamal-abdelnasser"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/p-school-light.svg"><img width="68%" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/p-school-dark.svg" alt="Gamal Abdel Nasser, a management system for a real school in Egypt. Next.js, tRPC, Prisma."></picture><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/school-still.webp"><img width="29%" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/school.webp" alt=""></picture></a>
+
 <br>
 
-He'll tell you when an idea is bad, then stay up fixing it anyway. He also can't leave an animation alone. This page was supposed to be three lines.
+<a href="https://github.com/ttherealdev/nixos-config"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/desk-light.svg"><img width="100%" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/desk-dark.svg" alt="Where he works. This is his real screen, NixOS and all. He wrote the bar himself."></picture></a>
 
-</details>
-</details>
+<a href="https://github.com/ttherealdev/najm-shell"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/desk-still.webp"><img width="100%" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/desk.webp" alt="His desktop in a frame of liquid metal, with Zib walking along the top edge"></picture></a>
 
-<details>
-<summary>What's on his desk?</summary>
 <br>
 
-NixOS, a Hyprland desktop he wrote himself because every status bar annoyed him, and a cup that is always almost empty.
+<a href="https://anas.codes/about"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/kit-light.svg"><img width="100%" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/kit-dark.svg" alt="What he builds with. Leave them too close together and they fuse."></picture></a>
 
-<img width="110" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/cup.webp" alt="Zib turning into a coffee cup">
+<a href="https://anas.codes/about"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/kit-still.webp"><img width="100%" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/kit.webp" alt="TypeScript, Next.js, React, Rust, Astro, PostgreSQL, Prisma, tRPC, Redis, Docker, three.js, WebGL, NixOS, Bun, Tailwind CSS, Typesense, Linux, Neovim, Quickshell and Git as drops of liquid metal"></picture></a>
 
-</details>
-<br clear="right">
-</details>
-
-<details>
-<summary><b>What has he made?</b></summary>
 <br>
 
-<a href="https://github.com/ttherealdev/computerge"><img align="left" width="120" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/computerge.webp" alt="The Computerge logo in blue metal"></a>
+<a href="https://github.com/ttherealdev?tab=repositories"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/year-light.svg"><img width="100%" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/year-dark.svg" alt="His year, on foot. Every week of commits is a bit of land. Busy weeks are hills. I walk all of it, every day."></picture></a>
 
-**[Computerge](https://github.com/ttherealdev/computerge)**<br>
-A hardware store that lives in two countries. Egypt pays in pounds and reads right to left, the US pays in dollars and doesn't. [Go in](https://computerge.vercel.app).
+<a href="https://github.com/ttherealdev?tab=repositories"><img width="100%" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/output/year.svg" alt="The last year of contributions as hills of liquid metal, with Zib walking over them"></a>
 
-<br clear="left">
-
-<a href="https://github.com/mak3r-net"><img align="left" width="120" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/mak3r.webp" alt="The Mak3r logo in red metal"></a>
-
-**[Mak3r](https://github.com/mak3r-net)**<br>
-Discord bots, hosted for people who don't want to know what a server is. Still being built. So am I, honestly.
-
-<br clear="left">
-
-<a href="https://github.com/ttherealdev/najm-shell"><img align="left" width="120" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/najm.webp" alt="A metal star"></a>
-
-**[najm](https://github.com/ttherealdev/najm-shell)**<br>
-The desktop from his desk. Panels melt out of the bar and the colours come from your wallpaper. The name is Arabic for star.
-
-<br clear="left">
-
-<a href="https://github.com/ttherealdev/playercn"><img align="left" width="120" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/playercn.webp" alt="A metal play button"></a>
-
-**[playercn](https://github.com/ttherealdev/playercn)**<br>
-Send one link and everyone watches the same frame at the same moment. Nobody has to count to three.
-
-<br clear="left">
-
-There's more in the [drawer](https://github.com/ttherealdev?tab=repositories).
-
-</details>
-
-<details>
-<summary><b>What does he do all day?</b></summary>
 <br>
 
-This is his last year on GitHub. Busy weeks are hills. I have to walk it every day.
+<a href="https://anas.codes/about"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/rules-light.svg"><img width="100%" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/rules-dark.svg" alt="Things he won't trade. Feel first: an app should have weight. Built to last: typed from the database to the button. Fast on a bad phone, not only on his."></picture></a>
 
-<img width="100%" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/output/year.svg" alt="The last year of contributions as hills of liquid metal, with Zib walking over them">
-
-<details>
-<summary>And the flat parts?</summary>
 <br>
 
-He was asleep. Same as me.
+<a href="mailto:anasmo.dev@gmail.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/hello-still.webp"><img width="100%" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/hello.webp" alt="say hi, in liquid metal"></picture></a>
 
-<img width="110" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/sleep.webp" alt="Zib melted and asleep">
+<a href="mailto:anasmo.dev@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/hi-light.svg"><img width="100%" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/hi-dark.svg" alt="Need something built? Tell him what it is and who it's for. A messy first message is fine."></picture></a>
 
-</details>
-</details>
+<a href="mailto:anasmo.dev@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/l-mail-light.svg"><img width="138" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/l-mail-dark.svg" alt="Email"></picture></a> <a href="https://anas.codes"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/l-site-light.svg"><img width="239" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/l-site-dark.svg" alt="anas.codes"></picture></a> <a href="https://discord.com/users/555873880384995329"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/l-discord-light.svg"><img width="175" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/l-discord-dark.svg" alt="Discord"></picture></a> <a href="https://www.instagram.com/ttherealdev"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/l-insta-light.svg"><img width="221" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/l-insta-dark.svg" alt="Instagram"></picture></a>
 
-<details>
-<summary><b>I need him to build something.</b></summary>
-<br>
-<img align="right" width="130" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/mail.webp" alt="Zib turning into an envelope">
-
-Good, I want a bigger page.
-
-[Write to him](mailto:anasmo.dev@gmail.com), or find him on [Discord](https://discord.com/users/555873880384995329) and [Instagram](https://www.instagram.com/ttherealdev). Say what it is and who it's for. A messy first message is fine.
-
-<br clear="right">
-</details>
-
-<details>
-<summary><i>Poke Zib.</i></summary>
-<br>
-<img width="120" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/poke.webp" alt="Zib wobbling and smiling">
-
-That tickles.
-
-<details>
-<summary><i>Again.</i></summary>
 <br>
 
-Hey.
-
-<details>
-<summary><i>Again.</i></summary>
-<br>
-<img width="120" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/code.webp" alt="Zib turning into code brackets">
-
-I can close your tab, you know. I can't. But I thought about it.
-
-<details>
-<summary><i>One more.</i></summary>
-<br>
-<img width="120" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/heart.webp" alt="Zib turning into a heart">
-
-Okay, I like you. On his [website](https://anas.codes) you can pick me up and throw me. Don't tell him I said that.
-
-</details>
-</details>
-</details>
-</details>
+<a href="https://anas.codes"><img width="25%" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/sleep.webp" alt="Zib, melted and asleep"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/bye-light.svg"><img width="72%" src="https://raw.githubusercontent.com/ttherealdev/ttherealdev/main/assets/text/bye-dark.svg" alt="That's all. I'm going back to sleep. On his website you can pick me up and throw me. Don't tell him I said that."></picture></a>
